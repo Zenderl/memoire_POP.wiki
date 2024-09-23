@@ -1,3 +1,3 @@
 ce document regroupe le commentaire de mon modèle conceptuel en se basant sur le modèle MCD importer sur github ainsi que mon [catalogue d'information]. le MCD se divise entre les classe d'objet qui sont des persistent item (en rose dans le modèle conceptuel) et les classes temporelle qui sont des temporal entity (en vert dans le modèle conceptuel). les différentes classes sont reliées entre elles par des relations basées sur le mode 0..n > 1. dans la plupart des cas, les relations partent d'une classe temporelle vers une classe d'objet, cela permet de mieux concevoir le rôle de pivot qu'occupe ces classes temporelles. il y a néanmoins une exception avec les classes metier et groupe qui font une relation entre deux classes d'objets.
 
-![MCD](MCD_to_database_conseil_federal.jpg)
+![MCD](MCD_POP.drawio)
