@@ -24,6 +24,10 @@
 * définition
 * orientation politique
 
+## liste
+* nom
+* definition
+
 ### metier
 * nom
 * définition
@@ -41,4 +45,5 @@
 * personne a tel metier et/ou groupe de metiers
 * personne est membre de telle(s) organisation
 * personne est en liste dans quel district
-* personne est membre de tel parti
+* personne est membre de tel liste
+* liste représente tel parti
