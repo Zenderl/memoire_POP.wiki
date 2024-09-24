@@ -10,9 +10,18 @@ Nous allons nous baser sur le concept du [diagramme de classe](https://fr.wikipe
 ***
 
 ## phase exploratoire
+* [liste des candidat.e.s au Grand Conseil et commentaires](https://github.com/Zenderl/memoire_POP/wiki/liste-des-candidat.e.s-au-Grand-Conseil-et-commentaires)
+* [catalogue d'informations](https://github.com/Zenderl/memoire_POP/wiki/catalogue-d'informations)
+* [commentaire sur la recherche et la population](https://github.com/Zenderl/memoire_POP/wiki/commentaire-sur-la-recherche-et-la-population)
+* [problématique et questionnements](https://github.com/Zenderl/memoire_POP/wiki/probl%C3%A9matique-et-questionnements)
+* [problématique et questions de recherche du mémoire](https://github.com/Zenderl/memoire_POP/wiki/probl%C3%A9matique-et-questions-de-recherches-du-m%C3%A9moire)
 
 ## création de la base de données
+* [modèle rationnel](https://github.com/Zenderl/memoire_POP/wiki/mod%C3%A8le-rationnel)
+* [commentaire sur le modèle conceptuel](https://github.com/Zenderl/memoire_POP/wiki/commentaire-sur-le-mod%C3%A8le-conceptuel)
 
 ## requêtes sur la base de données et carnets d'analyses
+* [questions de recherche sous forme de requêtes SQL]
+* [requêtes SQL récurrentes]
 
 Ce wiki, tant par sa construction que par les recherches et analyses décrite ci-dessus s'inspire [d'un wiki sur le Conseil fédéral et le Conseil national](https://github.com/Zenderl/conseil_federal/wiki) réalisé dans le cours d'humanités numériques de Francesco Beretta en automne 2023 et au printemps 2024. J'ai également pu bénéficier de l'accompagnement de Monsieur Beretta pour la réalisation de ces carnets d'analyses et l'aspect technique du wiki en tant que tel.
