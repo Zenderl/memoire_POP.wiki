@@ -4,8 +4,7 @@
 ### personne
 * nom
 * prenom
-* parti
-* genre
+* sexe
 * date de mort
 
 ### naissance
@@ -17,15 +16,20 @@
 
 ### organisation
 * nom
+* definition
 * niveau politique
 
-### liste
+### parti_politique
 * nom
-* parti
+* définition
+* orientation politique
 
 ### metier
 * nom
-* genre
+* définition
+
+### groupe
+* définition
 
 ### membre
 * date de debut
@@ -34,7 +38,7 @@
 ### relations entre objets
 * personne est originaire de quel lieu
 * personne est au Grand Conseil avec telle(s) personnes
-* personne a tel metier
+* personne a tel metier et/ou groupe de metiers
 * personne est membre de telle(s) organisation
 * personne est en liste dans quel district
-* personne est membre de telle liste
+* personne est membre de tel parti
