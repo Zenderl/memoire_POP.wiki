@@ -1,1 +1,16 @@
-Welcome to the memoire_POP wiki!
+# Mémoire de master en sciences historiques
+Ce projet de dépot github fait partie de mon mémoire en histoire à l'Université de Neuchâtel, sous la direction de Madame Kristina Schulz et avec le soutien de Francesco Beretta pour la mise en place de la base de données et des analyses quantitatives.
+
+Le projet presenté sur ce wiki se base sur une démarche exploratoire, avec pour sujet les éléctions au Grand Conseil neuchâtelois entre 1953 et 1977. Il s'agira de proposer un modèle du champ des candidat.e.s au Grand Conseil, selon la [notion de champ](https://fr.wikipedia.org/wiki/Champ_(sociologie)) de Bourdieu, c'est-à-dire une représentation simplifiée des positions respectives des agents, ainsi que celle des appartenances aux organisations, et des relations entre celles-ci. Les listes des partis pour les élections cantonales, ont la particularité d'être composées d'individus venant d'horizon et de carrières diverses. Nous allons donc nous intéresser aux différent.e.s membres présent.e.s sur cette liste, à leur orientation politique, à leur districts et à leur genre principalement, tout en proposant un modèle d'évolution de cette structure sur les sept élections concernées. Ces différents éléments nous permettront de voir si nous pouvons définir des profils de candidat.e.s en fonction des partis et surtout en fonction du genre. 
+
+La question du genre est central dans cette recherche et est la base de mon travail de mémoire basé sur les campagnes pour le suffrage féminin cantonal en 1959 et fédéral en 1971 par le POP. la page [problématique et questions de recherches du mémoire] permet de mieux définir mon travail de recherche et d'y inscrire ce présent wiki. 
+
+Nous allons nous baser sur le concept du [diagramme de classe](https://fr.wikipedia.org/wiki/Diagramme_de_classes) afin de délimiter un certain nombres de proprietés propres aux individus etudié.e.s. Ces prorietés repondent à une approche prosoprographiques, répertoriant ainsi les caractéristiques des individus afin de mettre en évidence des profils biographiques et de leur parcours politiques et professionnels.
+
+## phase exploratoire
+
+## création de la base de données
+
+## requêtes sur la base de données et carnets d'analyses
+
+Ce wiki, tant par sa construction que par les recherches et analyses décrite ci-dessus s'inspire [d'un wiki sur le Conseil fédéral et le Conseil national](https://github.com/Zenderl/conseil_federal/wiki) réalisé dans le cours d'humanités numériques de Francesco Beretta en automne 2023 et au printemps 2024. J'ai également pu bénéficier de l'accompagnement de Monsieur Beretta pour la réalisation de ces carnets d'analyses et l'aspect technique du wiki en tant que tel.
