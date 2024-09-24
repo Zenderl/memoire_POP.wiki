@@ -7,6 +7,8 @@ La question du genre est central dans cette recherche et est la base de mon trav
 
 Nous allons nous baser sur le concept du [diagramme de classe](https://fr.wikipedia.org/wiki/Diagramme_de_classes) afin de délimiter un certain nombres de proprietés propres aux individus etudié.e.s. Ces prorietés repondent à une approche prosoprographiques, répertoriant ainsi les caractéristiques des individus afin de mettre en évidence des profils biographiques et de leur parcours politiques et professionnels.
 
+***
+
 ## phase exploratoire
 
 ## création de la base de données
