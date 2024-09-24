@@ -11,7 +11,7 @@ Nous allons nous baser sur le concept du [diagramme de classe](https://fr.wikipe
 
 ## phase exploratoire
 * [liste des candidat.e.s au Grand Conseil et commentaires](https://github.com/Zenderl/memoire_POP/wiki/liste-des-candidat.e.s-au-Grand-Conseil-et-commentaires) > en attente des listes
-* [catalogue d'informations](https://github.com/Zenderl/memoire_POP/wiki/catalogue-d'informations)
+* [catalogue d'information](https://github.com/Zenderl/memoire_POP/wiki/catalogue-d'information)
 * [commentaire sur la recherche et la population](https://github.com/Zenderl/memoire_POP/wiki/commentaire-sur-la-recherche-et-la-population) > en cours
 * [problématique et questionnements](https://github.com/Zenderl/memoire_POP/wiki/probl%C3%A9matique-et-questionnements) > en cours
 * [problématique et questions de recherche du mémoire](https://github.com/Zenderl/memoire_POP/wiki/probl%C3%A9matique-et-questions-de-recherches-du-m%C3%A9moire) > attendre la réalisation de la 1e problématique
