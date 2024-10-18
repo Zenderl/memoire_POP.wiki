@@ -14,11 +14,6 @@
 * nom
 * district
 
-### organisation
-* nom
-* definition
-* niveau politique
-
 ### metier
 * nom
 * définition
