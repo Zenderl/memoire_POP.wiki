@@ -1,6 +1,6 @@
 # catalogue d'information
 
-## objet - candidat.e.s au Grand Conseil neuchâtelois
+## objet - Femmes du POP
 ### personne
 * nom
 * prenom
