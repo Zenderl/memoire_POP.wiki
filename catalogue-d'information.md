@@ -6,60 +6,75 @@
 * prenom
 * sexe
 * date de mort
+* sources
 
 ### naissance
 * date de naissance
+* sources
 
 ### lieu
 * nom
 * district
+* sources
 
 ### metier
 * nom
 * définition
+* sources
 
 ### type
 * définition
+* sources
 
 ### membre
 * année debut
 * année fin
+* sources
 
 ### organisation
 * nom
 * définition
 * niveau politique
+* sources
 
 ### appartenance
 * année début
 * année fin
+* sources
 
 ### groupe
 * nom
 * définition
+* sources
 
 ### type 
 * définition
+* sources
 
 ### exercice
 * année début
 * année fin
+* sources
 
 ### fonction
 * nom 
 * définition
+* sources
 
 ### participation
 * année début
 * année fin
+* sources
 
 ### événement 
 * nom
 * définition
+* sources
 
 ### type
 * nom
 * définition
+* sources
 
 
 
