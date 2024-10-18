@@ -71,5 +71,7 @@
 * personne a tel metier et/ou groupe de metiers
 * personne est membre de telle(s) organisation
 * personne est en liste dans quel district
-* personne est membre de tel liste
-* liste représente tel parti
+* personne est appartient à tel groupe (parti, syndicat)
+* personne exerce telle fonction dans tel groupe
+* personne participe à tel événement
+* telle participation se tient dans tel district
