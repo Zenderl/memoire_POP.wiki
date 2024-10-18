@@ -19,25 +19,56 @@
 * definition
 * niveau politique
 
-### parti_politique
-* nom
-* définition
-* orientation politique
-
-## liste
-* nom
-* definition
-
 ### metier
 * nom
 * définition
 
-### groupe
+### type
 * définition
 
 ### membre
-* date de debut
-* date de fin
+* année debut
+* année fin
+
+### organisation
+* nom
+* définition
+* niveau politique
+
+### appartenance
+* année début
+* année fin
+
+### groupe
+* nom
+* définition
+
+### type 
+* définition
+
+### exercice
+* année début
+* année fin
+
+### fonction
+* nom 
+* définition
+
+### participation
+* année début
+* année fin
+
+### événement 
+* nom
+* définition
+
+### type
+* nom
+* définition
+
+
+
+
 
 ### relations entre objets
 * personne est originaire de quel lieu
