@@ -11,15 +11,14 @@ Nous allons nous baser sur le concept du [diagramme de classe](https://fr.wikipe
 
 ## phase exploratoire
 * [liste des candidat.e.s au Grand Conseil et commentaires](https://github.com/Zenderl/memoire_POP/wiki/liste-des-candidat.e.s-au-Grand-Conseil-et-commentaires) > en attente des listes
-* [catalogue d'information](https://github.com/Zenderl/memoire_POP/wiki/catalogue-d'information) > en cours de modification
+* [catalogue d'information](https://github.com/Zenderl/memoire_POP/wiki/catalogue-d'information)
 * [commentaire sur la recherche et la population](https://github.com/Zenderl/memoire_POP/wiki/commentaire-sur-la-recherche-et-la-population) > en cours
 * [problématique et questionnements](https://github.com/Zenderl/memoire_POP/wiki/probl%C3%A9matique-et-questionnements) > en cours
 * [problématique et questions de recherche du mémoire](https://github.com/Zenderl/memoire_POP/wiki/probl%C3%A9matique-et-questions-de-recherches-du-m%C3%A9moire) > attendre la réalisation de la 1e problématique
 
 ## création de la base de données
-* [modèle rationnel](https://github.com/Zenderl/memoire_POP/wiki/mod%C3%A8le-rationnel) > en cours de modification
-* [commentaire sur le modèle conceptuel](https://github.com/Zenderl/memoire_POP/wiki/commentaire-sur-le-mod%C3%A8le-conceptuel) > en cours de modification
-
+* [modèle rationnel](https://github.com/Zenderl/memoire_POP/wiki/mod%C3%A8le-rationnel)
+* [commentaire sur le modèle conceptuel](https://github.com/Zenderl/memoire_POP/wiki/commentaire-sur-le-mod%C3%A8le-conceptuel)
 ## requêtes sur la base de données et carnets d'analyses > réalisation printemps 2025
 * [questions de recherche sous forme de requêtes SQL]
 * [requêtes SQL récurrentes]
