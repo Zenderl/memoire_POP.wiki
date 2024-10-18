@@ -11,7 +11,7 @@ Le modèle rationnel developpé sur SQLite Studio a été fait en se basant sur 
 * appartenance (_pk_appartenance_, date_debut [INTEGER], date_fin [INTEGER], sources, _fk_personne_, _fk_groupe_)
 * groupe (_pk_groupe_, nom, definition, sources, _fk_type_G_)
 * type (_pk_type_G_, nom, definition, sources)
-* exercice (pk_exercice_, annee_debut [INTEGER], annee_fin [INTEGER], sources, _fk_appartenance_, _fk_fonction_)
+* exercice (pk_exercice_, annee_debut [INTEGER], annee_fin [INTEGER], sources, _fk_personne_, _fk_fonction_)
 * fonction (pk_fonction_, nom, definition, sources)
 * participation (_pk_participation_, annee_debut [INTEGER], annee_fin [INTEGER], sources, _fk_personne_, _fk_lieu_, _fk_evenement_)
 * evenement (_pk_evenement_, nom, definition, sources, _fk_type_E)
