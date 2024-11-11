@@ -4,6 +4,8 @@ Le modèle rationnel developpé sur SQLite Studio a été fait en se basant sur 
 * personne (_pk_personne_, nom, prenom, sexe, date_de_mort [TEXT format ISO], sources)
 * naissance (_pk_naissance_, date_naissance [TEXT format ISO], sources, _fk_personne_, _fk_lieu_)
 * lieu (_pk_lieu_, nom, district, sources)
+* relation (_pk_relation_, date, sources, _fk_personne_, _fk_type_R_)
+* type (_pk_type_R_, definition, sources)
 * metier (_pk_metier_, nom, definition, sources, _fk_type_M__, _fk_personne_)
 * type (_pk_type_M_, definition, sources)
 * membre (_pk_membre_, annee_debut [INTEGER], annee_fin [INTEGER], sources, _fk_personne_, _fk_organisation_)
