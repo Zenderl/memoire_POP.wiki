@@ -17,6 +17,16 @@ cette classe permet de notifier les lieux auxquels sont lié.e.s les individus q
 > ### propriétés
 nom, district, sources. il s'agit d'une classe objet (_persistent item_), par exemple XXX
 
+### relation
+cette classe permet de notifier les relations entre les individus que ce soit les filiations, les mariages ou les fratries.
+> ### propriétés
+date, sources. il sagit d'une classe temporelle (_temporal entity_). Par exemple XXXX
+
+## type
+il s'agit de renseigner le type de relation qu'ont les individus afin d'obtenir une valeur comparable.
+> ### propriétés
+définition, sources. il s'agit d'une classe objet (_persistent item_). Par exemple XXX
+
 ## metier
 Un métier ou tout autre type d'occupation. cela permet de faire une ébauche de CV des individus et voir leur parcours professionnel. cette classe d'objets est en relation avec la classe groupe qui permet de spécifier le métier en question et d'en permettre une meilleure classification.
 > ### propriétés
