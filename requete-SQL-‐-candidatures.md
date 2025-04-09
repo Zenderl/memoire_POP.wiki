@@ -18,6 +18,8 @@ Le résultat de la requête présente tous les individus ayant été à un momen
 
 Avec ce tableau, on peut voir que sur les 117 individus listés, seules 28 femmes ont été candidates, ce qui 23,9% des individus. On peut également relever, que les femmes sont davantages présentes dans le district de La Chaux-de-Fonds, cela peut s'expliquer par l'importance de la section dans le parti cantonal, ou alors par les différences villes-campagne (sachant que Neuchâtel vient en second dans la distribution des lieux).
 
+Sur ces 5 élections, le POP a systématiquement présenté des candidatures féminines et réussi même dès 1961 à faire élire Margot/Marguerite Greub au Parlement cantonal, ce qui en fait une des premières femmes députées. La proportion de candidature féminine varie entre 20% et 33%, suivant les années, mais il n'y a pas une évolution linéaire. Le nombre d'élue reste également très stable, 2 femmes sont élues durant la législature 1961-1965 (Marcerlle Corswant intégrant le Grand Conseil en 1964 comme vienne-ensuite) et elles conserveront leur mandat respectivement jusqu'en 1973 et 1979. Il s'agit dans pour ces deux femmes, de militantes très actives au sein du parti et sur la scène politique locale, ce qui peut expliquer leur succès. 
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
