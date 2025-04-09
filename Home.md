@@ -22,6 +22,7 @@ Nous allons nous baser sur le concept du [diagramme de classe](https://fr.wikipe
 * [modèle rationnel](https://github.com/Zenderl/memoire_POP/wiki/mod%C3%A8le-rationnel)
 * [commentaire sur le modèle conceptuel](https://github.com/Zenderl/memoire_POP/wiki/commentaire-sur-le-mod%C3%A8le-conceptuel)
 ## requêtes sur la base de données et carnets d'analyses > réalisation printemps 2025
+* [requêtes SQL - candidatures](https://github.com/Zenderl/memoire_POP/wiki/requete-SQL-%E2%80%90-candidatures)
 * [questions de recherche sous forme de requêtes SQL]
 * [requêtes SQL récurrentes]
 
