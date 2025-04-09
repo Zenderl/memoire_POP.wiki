@@ -212,6 +212,8 @@ where election='election_parlement' and candidature='1961'
 group by id
 order by id asc;
 ```
+1961 est une élection particulière dans le Canton de Neuchâtel, car il s'agit de la 1e fois que les femmes sont éligibles pour le Grand Conseil. Le POP va proposer 8 femmes sur les 40 candidat.e.s, dont les 2/3 dans le districts de La Chaux-de-Fonds. Une seule d'entre elles est élue, il s'agit de Margot/Marguerite Greub qui siégera jusqu'en 1973. Elle sera suivie en 1964, suite à la mort d'André Corswant, par Marcelle Corswant élue comme vienne-ensuite et qui conservera jusqu'en 1979.
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -327,6 +329,7 @@ where election='election_parlement' and candidature='1965'
 group by id
 order by id asc;
 ```
+En 1965, le POP propose en liste 10 femmes sur les 31 candidat.e.s, ce qui représente près de 1 personne sur 3. Les deux élues conservent leur siège. A nouveau, le district de La Chaux-de-Fonds présente la grande majorité des femmes.
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -434,6 +437,7 @@ where election='election_parlement' and candidature='1969'
 group by id
 order by id asc;
 ```
+En 1969, le POP présente 40 candidat.e.s dont 8 femmes, ce qui représente une forte diminution passant de 30% à 20% de candidatures féminines. la répartition entre les districts s'équilibrent, Chaux-de-Fonds présentant la moitié moins de candidates, au profit de Neuchâtel. On peut donc voir une dominance des candidatures féminines dans les grandes villes du Canton.
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -550,6 +554,7 @@ where election='election_parlement' and candidature='1973'
 group by id
 order by id asc;
 ```
+En 1973, le POP propose 24 candidat.e.s dont 5 femmes, ce qui représente une légère augmentation de la proportion hommes/femmes (environ 25%). Toutefois Margot/Marguerite Greub n'est pas réélue pour un nouveau mandat et Marcelle Corswant reste donc la seule femme élue du parti.
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -651,6 +656,7 @@ where election='election_parlement' and candidature='1973'
 group by id
 order by id asc;
 ```
+En 1977, le POP présente 10 femmes sur ses 30 candidat.e.s, ce qui équivaut de nouveau à 1/3 de participation féminine. l'équilibre entre les Montagne et le littoral est assez stable avec une répartition 50/50 des candidatures.
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
