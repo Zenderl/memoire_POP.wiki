@@ -13,10 +13,9 @@ ces requêtes ont pour but d'analyser les listes électorales en fonction du gen
 1. évolution des candidatures féminines selon les époques
 2. candidatures des militantes et type d'élection
 3. répartition socio-professionnelle des candidat.e.s
-4. répartition des postes à responsabilité (présidence ou chef.fe de groupe)
 * organes du parti
 ces requêtes vont me permettre d'analyser la répartition des postes à responsabilité et surtout la participation des femmes au fil des années aux organes directeurs du parti (tant au niveau cantonal que national - pour les représentant.e.s neuchâtelois).
-1. participation des militantes aux organes cantonaux et/ou de secrétariat entre 1974-1986
+1. participation des militantes aux organes cantonaux et/ou de secrétariat entre 1974-1985
 * militantisme externes
 comme bon nombre des militant.e.s sont aussi membres de syndicats ou d'autres associations, en particulier l'UFPP, il est important de s'intéresser aux différentes affiliations des membres et s'il y a une corrélation entre des postes à responsabilité au sein de l'UFPP et au sein du POP.
 1. représentation des militant.e.s syndicalistes 
