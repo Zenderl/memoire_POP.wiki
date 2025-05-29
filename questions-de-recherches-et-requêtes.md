@@ -4,10 +4,49 @@ Les dépouillements de mes fonds d'archives (principalement celui du POP et les 
 ## questions de recherches
 * femmes au sein du parti
 ces requêtes vont me permettre d'analyser les membres du POP suivant différents critères et en appliquant une question de genre et les potentielles évolutions temporelles. le but est de déterminer une sorte de "profil/parcours" des militantes. analyser aussi les adhésions tant hommes que femmes sur une période de 10ans
-1. répartitions et adhésions des femmes suivant les époques (que sur les femmes et pas exhaustif)
-2. évolution des adhésions entre 1959-1966 (prendre toutes les adhésions)
-3. répartition socio-professionnelle des militantes 
-4. relations familiales et conjugales 
+1. évolution des adhésions entre 1959-1973 (prendre toutes les adhésions)
+cette requête permet de voir le nombre d'adhésion par genre sur une période de 15ans. séparé par période de 3ans pour regrouper les individus. 
+besoin : 
+> table personne
+> * nom/prénom
+> * ID
+> * année d'adhésion
+> * genre
+2. répartition socio-professionnelle des militant.e.s 
+cette requête permet de s'intéresser aux environnements socio-professionnelle des militant.e.s. pour voir d'une part les professions des militantes selon les types définis. et ensuite voir les types suivant les genres
+besoin : 
+> table personne
+> * nom/prénom
+> * ID
+> * genre
+
+> table travaille
+> * fk_personne
+> * fk_metier
+
+> table métier
+> * métier
+> * fk_type_M
+
+> table type métier
+> * type métier 
+3. relations familiales et conjugales 
+cette requête permet de voir les liens familiaux entre les individus et définir si les femmes intègrent le parti avec/à cause de leur conjoint. cette requête peut au besoin intégrer une dimension temporelle en délimitant des périodes de 10ans (de 1944-1984, 4 périodes).
+besoin : 
+> table personne
+> * nom/prénom
+> * ID
+> * année d'adhésion
+> * genre
+
+> table relation
+> * fk_personne1
+> * fk_personne2
+> * fk_type_R
+
+> type relation
+> * type relation
+
 * candidats et candidates
 ces requêtes ont pour but d'analyser les listes électorales en fonction du genre et des catégories socio-professionnelles, afin de voir les évolutions et représentations de certaines catégories prédominantes.
 1. évolution des candidatures féminines selon les époques
