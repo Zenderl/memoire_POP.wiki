@@ -20,4 +20,3 @@ ces requêtes vont me permettre d'analyser la répartition des postes à respons
 comme bon nombre des militant.e.s sont aussi membres de syndicats ou d'autres associations, en particulier l'UFPP, il est important de s'intéresser aux différentes affiliations des membres et s'il y a une corrélation entre des postes à responsabilité au sein de l'UFPP et au sein du POP.
 1. représentation des militant.e.s syndicalistes 
 2. réprésentation des membres du l'UFPP
-2. représentation de postes à responsabilité au sein de l'UFPP
